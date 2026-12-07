@@ -25,7 +25,7 @@ import {
 import { buttonVariants } from "@/components/ui/button"
 import { pageMetadata } from "@/lib/metadata"
 import { getPressReleases } from "@/lib/press"
-import { apps, people, platforms, site, topics } from "@/lib/site"
+import { apps, people, platforms, site } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 export const metadata: Metadata = pageMetadata({
@@ -35,10 +35,14 @@ export const metadata: Metadata = pageMetadata({
   absoluteTitle: true,
 })
 
+// Counted from the data the page shows, so the stats can't drift from it.
 const facts = [
-  { value: "03", label: "Media platforms" },
-  { value: "04", label: "Apps shipped" },
-  { value: "03", label: "Build targets — web, mobile & VR" },
+  { value: platforms.length, label: "Media platforms" },
+  {
+    value: apps.filter((app) => app.links.some((link) => link.href)).length,
+    label: "Apps live in stores",
+  },
+  { value: 3, label: "Build targets — web, mobile & VR" },
 ]
 
 const platformIcons = {
@@ -62,20 +66,7 @@ export default async function Home() {
         <Container>
           <div className="grid items-center gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-6">
             <div>
-              <Link
-                href="/press"
-                className="group inline-flex items-center gap-2.5 rounded-full bg-white/4 py-1 pr-3.5 pl-1 text-xs text-muted-foreground ring-1 ring-line backdrop-blur transition hover:bg-white/8 hover:text-foreground"
-              >
-                <span className="bg-brand rounded-full px-2.5 py-1 text-[0.68rem] font-semibold text-white">
-                  New
-                </span>
-                <span className="max-w-[15rem] truncate sm:max-w-md">
-                  {latest.title}
-                </span>
-                <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-
-              <h1 className="display mt-8 text-[2.9rem] sm:text-7xl lg:text-[5.4rem] xl:text-[6.4rem]">
+<h1 className="display text-[2.9rem] sm:text-7xl lg:text-[5.4rem] xl:text-[6.4rem]">
                 Tracking the <em>next wave</em> of immersive technology
               </h1>
               <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
@@ -129,31 +120,10 @@ export default async function Home() {
         </Container>
       </section>
 
-      {/* Topic ticker */}
-      <Container className="mt-16 sm:mt-20">
-        <div
-          className="glass overflow-hidden rounded-full mask-[linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] py-4"
-          aria-label="Topics we cover"
-        >
-          <div className="animate-marquee flex w-max">
-            {[...topics, ...topics].map((t, i) => (
-              <span
-                key={i}
-                aria-hidden={i >= topics.length}
-                className="display flex items-center text-xl whitespace-nowrap sm:text-2xl"
-              >
-                <span className="px-7">{t}</span>
-                <span className="text-gradient">✳</span>
-              </span>
-            ))}
-          </div>
-        </div>
-      </Container>
-
       {/* 01 — What we do (bento) */}
       <section className="pt-24 sm:pt-32">
         <Container>
-          <SectionRule index="01" label="What we do" />
+          <SectionRule label="What we do" />
           <div className="reveal mt-10 grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <SectionHeading
               title={
@@ -198,7 +168,7 @@ export default async function Home() {
                         <Icon className="size-4" />
                       </span>
                       <span className="flex-1 font-medium">{p.name}</span>
-                      <span className="label hidden text-[0.6rem] text-muted-foreground sm:block">
+                      <span className="label hidden text-muted-foreground sm:block">
                         {p.kind}
                       </span>
                     </li>
@@ -267,7 +237,7 @@ export default async function Home() {
       {/* 02 — Media platforms */}
       <section className="pt-24 sm:pt-32">
         <Container>
-          <SectionRule index="02" label="Media & content" />
+          <SectionRule label="Media & content" />
           <div className="reveal mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading
               title={
@@ -289,9 +259,9 @@ export default async function Home() {
             </Link>
           </div>
           <div className="mt-14 space-y-4">
-            {platforms.map((p, i) => (
+            {platforms.map((p) => (
               <div key={p.slug} className="reveal">
-                <PlatformCard platform={p} index={i} />
+                <PlatformCard platform={p} />
               </div>
             ))}
           </div>
@@ -301,7 +271,7 @@ export default async function Home() {
       {/* 03 — Apps */}
       <section className="pt-24 sm:pt-32">
         <Container>
-          <SectionRule index="03" label="Built by StormXR" />
+          <SectionRule label="Built by StormXR" />
           <div className="reveal mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading
               title={
@@ -333,7 +303,7 @@ export default async function Home() {
       {/* 04 — People */}
       <section className="pt-24 sm:pt-32">
         <Container>
-          <SectionRule index="04" label="The team" />
+          <SectionRule label="The team" />
           <SectionHeading
             className="reveal mt-10"
             title={
@@ -404,7 +374,7 @@ export default async function Home() {
       {/* 05 — Press */}
       <section className="pt-24 sm:pt-32">
         <Container>
-          <SectionRule index="05" label="In the news" />
+          <SectionRule label="In the news" />
           <div className="reveal mt-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeading title="Latest announcements" />
             <Link

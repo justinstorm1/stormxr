@@ -1,5 +1,6 @@
 import { articleHref, FEED_PATH, isExternal } from "@/lib/articles"
 import { getPublishedArticles } from "@/lib/convex-server"
+import { cachedImageUrl } from "@/lib/images"
 import { site } from "@/lib/site"
 
 // Picks up newly published articles without a redeploy.
@@ -46,7 +47,7 @@ export async function GET() {
       description &&
         `      <description>${escapeXml(description)}</description>`,
       a.headerImage &&
-        `      <media:content url="${escapeXml(a.headerImage)}" medium="image" />`,
+        `      <media:content url="${escapeXml(cachedImageUrl(a.headerImage))}" medium="image" />`,
       "    </item>",
     ]
       .filter(Boolean)

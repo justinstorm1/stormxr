@@ -16,7 +16,7 @@ const contactUs = {
 
 export const sitePrivacyPolicy: LegalDocument = {
   name: "Privacy Policy",
-  effectiveDate: "November 5, 2026",
+  effectiveDate: "December 7, 2026",
   sections: [
     {
       heading: "Introduction",
@@ -32,7 +32,6 @@ export const sitePrivacyPolicy: LegalDocument = {
         "You can browse the Site without creating an account or telling us who you are. We collect:",
         [
           "Information you give us: when you use our contact form, we collect your name, email address, phone number (optional), the topic you select, and your message.",
-          "Usage information: when you visit the Site, we collect limited, aggregated information about how it is used, such as pages viewed, the referring website, browser and operating system type, device type, and approximate country.",
           "Technical information: like most websites, our hosting provider automatically processes technical data such as your IP address and browser details in order to deliver pages and protect the Site.",
         ],
         "We do not ask for or knowingly collect sensitive personal information, and we do not collect payment information on the Site.",
@@ -44,7 +43,6 @@ export const sitePrivacyPolicy: LegalDocument = {
         "We use the information we collect to:",
         [
           "Respond to your messages, inquiries, and requests.",
-          "Understand how the Site is used so we can improve its content and performance.",
           "Protect the Site against spam, abuse, and security threats.",
           "Comply with legal obligations.",
         ],
@@ -60,8 +58,7 @@ export const sitePrivacyPolicy: LegalDocument = {
     {
       heading: "Analytics",
       blocks: [
-        "We use Vercel Web Analytics to understand how visitors use the Site. Vercel Web Analytics does not use cookies, does not identify you personally, and does not track you across other websites.",
-        "We see analytics only in aggregate, such as how many people visited a page. We do not use this information for advertising.",
+        "We do not use analytics, advertising, or tracking tools on the Site, and the Site does not set tracking cookies.",
       ],
     },
     {
@@ -94,7 +91,7 @@ export const sitePrivacyPolicy: LegalDocument = {
       blocks: [
         "We use a small number of third-party providers to operate the Site:",
         [
-          "Vercel: hosts the Site and provides privacy-friendly analytics.",
+          "Vercel: hosts the Site.",
           "Convex: provides our database, which stores contact form messages and Site content.",
           "Resend: delivers contact form messages to our team by email.",
           "Google: provides reCAPTCHA spam protection and hosts embedded YouTube videos.",
@@ -115,7 +112,6 @@ export const sitePrivacyPolicy: LegalDocument = {
       heading: "Data Retention",
       blocks: [
         "We keep contact form messages for as long as needed to respond to you and to maintain our business records. You can ask us to delete your messages at any time.",
-        "Analytics data is kept in aggregate and does not identify you personally.",
       ],
     },
     {

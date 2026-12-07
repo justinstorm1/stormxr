@@ -26,9 +26,9 @@ export default function MediaProjectsPage() {
       />
       <Container>
         <div className="space-y-4 border-b border-line">
-          {platforms.map((p, i) => (
+          {platforms.map((p) => (
             <div key={p.slug} className="reveal">
-              <PlatformCard platform={p} index={i} expanded />
+              <PlatformCard platform={p} expanded />
             </div>
           ))}
         </div>

@@ -69,7 +69,7 @@ export function SiteHeader() {
               scrolled ? "ring-transparent" : "ring-line"
             )}
           >
-            {nav.map((item, i) => {
+            {nav.map((item) => {
               const active = isActive(pathname, item.href)
               return (
                 <li key={item.href}>
@@ -83,14 +83,6 @@ export function SiteHeader() {
                         : "text-muted-foreground hover:bg-white/4 hover:text-foreground"
                     )}
                   >
-                    <span
-                      className={cn(
-                        "font-mono text-[0.62rem]",
-                        active ? "text-gradient" : "text-muted-foreground/60"
-                      )}
-                    >
-                      0{i + 1}
-                    </span>
                     {item.label}
                     {active && (
                       <span
@@ -140,7 +132,7 @@ export function SiteHeader() {
               { href: "/", label: "Home" },
               ...nav,
               { href: "/contact", label: "Contact" },
-            ].map((item, i) => {
+            ].map((item) => {
               const active =
                 item.href === "/"
                   ? pathname === "/"
@@ -157,9 +149,6 @@ export function SiteHeader() {
                         : "text-muted-foreground hover:bg-white/4 hover:text-foreground"
                     )}
                   >
-                    <span className="text-gradient font-mono text-xs">
-                      0{i}
-                    </span>
                     <span className="display flex-1 text-3xl">
                       {item.label}
                     </span>

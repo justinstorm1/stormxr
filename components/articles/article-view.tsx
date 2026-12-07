@@ -230,7 +230,7 @@ export function ArticleView({
 
       {related.length > 0 && (
         <Container className="mt-24 sm:mt-32">
-          <SectionRule index="→" label="Keep reading" className="mb-10" />
+          <SectionRule label="Keep reading" className="mb-10" />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((a) => (
               <ArticleCard key={a._id} article={a} />

@@ -35,7 +35,7 @@ export function AppCard({ app, className }: { app: App; className?: string }) {
           height={72}
           className="size-18 rounded-[1.25rem] object-cover shadow-xl ring-1 shadow-black/50 ring-white/15 transition-transform duration-300 group-hover:-translate-y-1 group-hover:-rotate-3"
         />
-        <span className="label rounded-full bg-white/5 px-2.5 py-1 text-[0.62rem] text-muted-foreground ring-1 ring-line">
+        <span className="label rounded-full bg-white/5 px-2.5 py-1 text-muted-foreground ring-1 ring-line">
           {platformLabel(app)}
         </span>
       </div>

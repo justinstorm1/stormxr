@@ -13,11 +13,9 @@ const icons = {
 /** A wide glass row for one media platform. Stack them with a gap. */
 export function PlatformCard({
   platform,
-  index,
   expanded = false,
 }: {
   platform: (typeof platforms)[number]
-  index: number
   expanded?: boolean
 }) {
   const Icon = icons[platform.slug]
@@ -33,10 +31,7 @@ export function PlatformCard({
         <Icon className="size-6" />
       </span>
       <div>
-        <p className="label flex items-center gap-2 text-muted-foreground">
-          <span className="text-gradient">0{index + 1}</span>
-          {platform.kind}
-        </p>
+        <p className="label text-muted-foreground">{platform.kind}</p>
         <h3 className="display mt-2 text-3xl sm:text-[2.6rem]">
           {platform.name}
         </h3>

@@ -47,7 +47,7 @@ export function ArticleCard({
           <div className="bg-dots absolute inset-0 opacity-50" />
         )}
         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/50 to-transparent" />
-        <span className="label absolute top-3 left-3 rounded-full bg-background/70 px-2.5 py-1 text-[0.6rem] text-foreground ring-1 ring-white/10 backdrop-blur">
+        <span className="label absolute top-3 left-3 rounded-full bg-background/70 px-2.5 py-1 text-foreground ring-1 ring-white/10 backdrop-blur">
           {sourceName ?? "NextWave XR"}
         </span>
       </div>

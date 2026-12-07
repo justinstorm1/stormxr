@@ -2,6 +2,7 @@ import Image from "next/image"
 import { Fragment } from "react"
 
 import { articleHeadings, isArticleFont } from "@/lib/articles"
+import { isConvexFile } from "@/lib/images"
 import { cn } from "@/lib/utils"
 
 /** A ProseMirror/TipTap JSON node, as stored in `articles.content`. */
@@ -17,15 +18,6 @@ const safeHref = (href: unknown) =>
   typeof href === "string" && /^(https?:|mailto:|\/|#)/i.test(href)
     ? href
     : undefined
-
-// Images uploaded to Convex file storage (allowed in next.config.ts).
-const isConvexFile = (src: string) => {
-  try {
-    return new URL(src).hostname.endsWith(".convex.cloud")
-  } catch {
-    return false
-  }
-}
 
 // Only embed video from known players; anything else is dropped.
 const embedHosts = [

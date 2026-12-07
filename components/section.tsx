@@ -37,22 +37,17 @@ export function Eyebrow({
   )
 }
 
-/** Numbered pill that opens a section: `(01 · What we do) ———`. */
+/** Label and hairline that open a section: `What we do ———`. */
 export function SectionRule({
-  index,
   label,
   className,
 }: {
-  index: string
   label: string
   className?: string
 }) {
   return (
     <div className={cn("flex items-center gap-4", className)}>
-      <span className="label inline-flex items-center gap-2.5 rounded-full px-3.5 py-1.5 text-muted-foreground ring-1 ring-line">
-        <span className="text-gradient">{index}</span>
-        {label}
-      </span>
+      <span className="label text-muted-foreground">{label}</span>
       <span aria-hidden className="h-px flex-1 bg-line" />
     </div>
   )

@@ -9,6 +9,8 @@ import type { ArticleSummary } from "@/lib/articles"
 import { cn } from "@/lib/utils"
 
 const PAGE_SIZE = 18
+/** Category chips shown above the grid. */
+const MAX_CHIPS = 8
 
 /** Every word of the query appears somewhere in the article's text. */
 function matches(article: ArticleSummary, words: string[]) {
@@ -67,7 +69,11 @@ export function ArticlesBrowser({
     for (const a of articles) {
       counts.set(a.category, (counts.get(a.category) ?? 0) + 1)
     }
-    return [...counts].sort((a, b) => b[1] - a[1]).map(([name]) => name)
+    // Only the biggest categories get a chip; search still finds the rest.
+    return [...counts]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, MAX_CHIPS)
+      .map(([name]) => name)
   }, [articles])
 
   if (articles.length === 0) {

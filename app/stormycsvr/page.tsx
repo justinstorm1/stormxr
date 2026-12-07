@@ -36,7 +36,7 @@ export default async function StormyCsVRPage() {
       />
       {videos.length > 0 && (
         <Container className="mb-24 sm:mb-32">
-          <SectionRule index="01" label="Latest videos" className="mb-10" />
+          <SectionRule label="Latest videos" className="mb-10" />
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {videos.map((v) => (
               <li key={v.id} className="glass reveal flex flex-col p-2">
@@ -79,7 +79,7 @@ export default async function StormyCsVRPage() {
       )}
       <Container>
         {videos.length > 0 && (
-          <SectionRule index="02" label="Follow along" className="mb-10" />
+          <SectionRule label="Follow along" className="mb-10" />
         )}
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {stormycsSocials.map((s) => (

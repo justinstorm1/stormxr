@@ -1,13 +1,13 @@
 import { formatArticleDate, isExternal } from "@/lib/articles"
 import { getPublishedArticle, getPublishedArticles } from "@/lib/convex-server"
+import { cachedImageUrl } from "@/lib/images"
 import { ogContentType, ogSize, renderOgImage } from "@/lib/og"
 
 export const alt = "NextWave XR article"
 export const size = ogSize
 export const contentType = ogContentType
-// Each render downloads the article's header image (often several MB) from
-// Convex storage, and bots request OG images constantly, so rebuild at most
-// daily. Title or header changes reach link previews within a day.
+// Bots request OG images constantly, so rebuild at most daily (the header
+// image itself comes from the image optimizer's cache, not Convex). Title or header changes reach link previews within a day.
 export const revalidate = 86400
 
 export async function generateStaticParams() {
@@ -34,6 +34,6 @@ export default async function Image({
     eyebrow: `NextWave XR · ${article.category}`,
     title: article.title,
     subtitle: `By ${article.author} · ${formatArticleDate(article.date)}`,
-    background: article.headerImage,
+    background: article.headerImage && cachedImageUrl(article.headerImage),
   })
 }

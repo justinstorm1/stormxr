@@ -80,7 +80,7 @@ export default async function NextWaveXRPage() {
 
       <section>
         <Container>
-          <SectionRule index="01" label="Latest writing" />
+          <SectionRule label="Latest writing" />
           <SectionHeading
             className="mt-10"
             title={
@@ -97,7 +97,7 @@ export default async function NextWaveXRPage() {
       </section>
 
       <Container className="mt-24 sm:mt-32">
-        <SectionRule index="02" label="Focus" className="mb-10" />
+        <SectionRule label="Focus" className="mb-10" />
         <div className="grid gap-4 md:grid-cols-2">
           {focus.map((f) => (
             <article key={f.title} className="glass reveal p-8 sm:p-9">

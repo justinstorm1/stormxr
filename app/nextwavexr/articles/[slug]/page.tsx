@@ -9,6 +9,7 @@ import {
   relatedArticles,
 } from "@/lib/articles"
 import { getPublishedArticle, getPublishedArticles } from "@/lib/convex-server"
+import { cachedImageUrl } from "@/lib/images"
 import { baseOpenGraph, feedAlternates } from "@/lib/metadata"
 import { site } from "@/lib/site"
 
@@ -95,7 +96,11 @@ export default async function ArticlePage(
     "@type": "NewsArticle",
     headline: article.title,
     description,
-    image: [article.headerImage ?? `${url}/opengraph-image`],
+    image: [
+      article.headerImage
+        ? cachedImageUrl(article.headerImage)
+        : `${url}/opengraph-image`,
+    ],
     datePublished: new Date(article.date).toISOString(),
     dateModified: new Date(article.updatedAt ?? article.date).toISOString(),
     author: [{ "@type": "Person", name: article.author }],

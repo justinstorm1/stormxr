@@ -72,7 +72,7 @@
   --secondary: oklch(0.21 0.022 270);
   --secondary-foreground: oklch(0.97 0.006 270);
   --muted: oklch(0.2 0.02 270);
-  --muted-foreground: oklch(0.72 0.02 270);
+  --muted-foreground: oklch(0.76 0.02 270);
   --accent: oklch(0.22 0.025 270);
   --accent-foreground: oklch(0.97 0.006 270);
   --destructive: oklch(0.704 0.191 22.216);
@@ -155,10 +155,15 @@
     line-height: 0.98;
   }
 
-  /* Brand gradient text; also applied to highlighted words in headlines. */
-  .text-gradient,
+  /* Highlighted words in headlines stay upright; only page titles (h1) get
+     the brand gradient, so it stays special instead of repeating per section. */
   .display em {
     font-style: normal;
+  }
+
+  /* Brand gradient text; also applied to highlighted words in page titles. */
+  .text-gradient,
+  h1.display em {
     background-image: var(--brand-gradient);
     -webkit-background-clip: text;
     background-clip: text;
@@ -175,7 +180,7 @@
   /* Mono micro-label used for eyebrows, indexes, and metadata. */
   .label {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     letter-spacing: 0.16em;
     text-transform: uppercase;
   }

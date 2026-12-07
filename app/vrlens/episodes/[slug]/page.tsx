@@ -176,7 +176,7 @@ export default async function EpisodePage(
 
       {others.length > 0 && (
         <Container className="mt-24 max-w-4xl sm:mt-32">
-          <SectionRule index="→" label="More episodes" />
+          <SectionRule label="More episodes" />
           <EpisodeList episodes={others} />
         </Container>
       )}

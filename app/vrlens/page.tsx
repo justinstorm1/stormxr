@@ -72,7 +72,7 @@ export default async function VRLensPage() {
 
       {latest && (
         <Container className="mb-6">
-          <SectionRule index="01" label="Latest episode" className="mb-10" />
+          <SectionRule label="Latest episode" className="mb-10" />
           <article className="glass reveal grid gap-8 p-6 sm:p-10 md:grid-cols-[auto_1fr] md:items-center">
             {latest.image && (
               <Image
@@ -145,7 +145,7 @@ export default async function VRLensPage() {
 
       {older.length > 0 && (
         <Container className="mt-24 sm:mt-32">
-          <SectionRule index="02" label="Earlier episodes" />
+          <SectionRule label="Earlier episodes" />
           <EpisodeList episodes={older} />
         </Container>
       )}
