@@ -255,6 +255,18 @@ export const apps: App[] = [
       { store: "Google Play", note: "Coming soon" },
     ],
   },
+  {
+    name: "Bendwell",
+    slug: "bendwell",
+    icon: "/images/BendwellLogo.png",
+    platform: "Mobile",
+    description:
+      "Bendwell is a habit tracker for building good habits and cutting back on or quitting others.",
+    links: [
+      { store: "App Store", note: "Coming soon" },
+      { store: "Google Play", note: "Coming soon" },
+    ],
+  },
 ]
 
 /**

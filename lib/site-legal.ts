@@ -155,13 +155,13 @@ export const sitePrivacyPolicy: LegalDocument = {
 
 export const termsOfUse: LegalDocument = {
   name: "Terms of Use",
-  effectiveDate: "November 27, 2026",
+  effectiveDate: "December 26, 2026",
   sections: [
     {
       heading: "Agreement to These Terms",
       blocks: [
         "These Terms of Use ('Terms') govern your access to and use of www.stormxr.tech (the 'Site'), operated by StormXR, LLC ('we', 'our', or 'us').",
-        "These Terms also cover any and all applications developed by StormXR, LLC (our 'Apps'), on any platform, including our mobile app TurboCharged. References to the Site in these Terms include our Apps unless the context requires otherwise. For our Apps, these Terms are the end-user license agreement.",
+        "These Terms also cover any and all applications developed by StormXR, LLC (our 'Apps'), on any platform, including our mobile apps TurboCharged and Bendwell. References to the Site in these Terms include our Apps unless the context requires otherwise. For our Apps, these Terms are the end-user license agreement.",
         "By accessing or using the Site, or by downloading, installing, or using any of our Apps, you agree to be bound by these Terms and by the applicable privacy policy: our Privacy Policy for the Site, or the App's own privacy policy for each App. If you do not agree, please do not use the Site or our Apps.",
       ],
     },
@@ -307,9 +307,64 @@ export const termsOfUse: LegalDocument = {
       ],
     },
     {
+      heading: "Bendwell",
+      blocks: [
+        "Bendwell is a mobile app for iOS (including iPad and Apple Watch) and Android published by StormXR, LLC. The Android version has not been released yet, and what these Terms say about Bendwell on Android or Google Play applies once it launches. It is a habit tracker for building good habits and cutting back on or quitting others. You do not need an account to use it.",
+        "You must be at least 13 years old to use Bendwell. If you are under the age of majority where you live, you may use Bendwell only if a parent or legal guardian agrees to these Terms.",
+        "The sections from Bendwell Pro Subscriptions and Purchases through Bendwell Reminders and Information apply to Bendwell in addition to the rest of these Terms.",
+        "How Bendwell handles your information is described in the Bendwell Privacy Policy at https://www.stormxr.tech/privacy-policy/bendwell",
+      ],
+    },
+    {
+      heading: "Bendwell Pro Subscriptions and Purchases",
+      blocks: [
+        "Basic habit tracking, streaks, and the craving timer are free. Bendwell Pro adds sync, habits that fill in from health data, full patterns, weekly letters after the first three, and custom colors. Sync uses iCloud on Apple devices and Google Drive on Android. Health data comes from Apple Health on Apple devices and Health Connect on Android. iCloud and Google Drive do not sync with each other.",
+        "Pro is offered as monthly and yearly auto-renewing subscriptions and as a one-time Lifetime purchase. Prices in U.S. dollars, on both the App Store and Google Play, are:",
+        [
+          "Monthly: $2.99 per month.",
+          "Yearly: $19.99 per year.",
+          "Lifetime: $49.99, paid once.",
+        ],
+        "Prices may vary by country, store, and taxes. The price shown at checkout is the one that applies.",
+        [
+          "Payment: payment is charged to your Apple Account or Google account when you confirm your purchase. Purchases are processed by Apple or Google, and we use RevenueCat to manage and verify them. We never receive your payment card details.",
+          "Automatic renewal: subscriptions renew automatically for the same period unless you cancel at least 24 hours before the end of the current period. Your account is charged for renewal within the 24 hours before the end of the current period.",
+          "Managing and cancelling: you can manage or cancel a subscription in the app, in your Apple Account settings, or in your Google Play subscription settings. Deleting the app does not cancel a subscription. If you cancel, Pro stays active until the end of the period you have already paid for.",
+          "Free trials and introductory offers: we may offer free trials or introductory prices. If we do, the offer's terms are shown in the app before you accept it, and unless you cancel at least 24 hours before the trial or introductory period ends, your subscription continues at the regular price. Any unused portion of a free trial is forfeited when you purchase a subscription.",
+          "Refunds: refunds are handled by Apple or Google under their own refund policies. Because we do not process payments, we cannot issue refunds ourselves.",
+          "Lifetime: a Lifetime purchase is a one-time payment that unlocks Pro for as long as StormXR, LLC continues to offer and support Bendwell. It refers to the lifetime of the app, not the lifetime of the purchaser. If Bendwell is discontinued, Lifetime access ends with it. A Lifetime purchase is personal to you and is not transferable.",
+          "One store only: Pro bought through the App Store does not work on Android, and Pro bought on Google Play does not work on Apple devices. This includes Lifetime. Purchases can be restored only through the store they were bought from.",
+          "Switching to Lifetime: buying Lifetime does not cancel a subscription you already have. You must cancel the subscription yourself to stop being charged for it.",
+          "Price changes: we may change our prices. Apple or Google will notify you of a subscription price change in advance, as their rules require, and a price change does not affect a period you have already paid for.",
+        ],
+        "If Pro ends, your habits and history stay, but Pro features pause until you have Pro again.",
+      ],
+    },
+    {
+      heading: "Your Data in Bendwell",
+      blocks: [
+        "You own the habits, history, notes, and other information you add to Bendwell. It is stored on your device and, if you turn on sync, in your own iCloud or Google Drive. We do not have a copy and cannot recover it for you.",
+        "You are responsible for backing up your data, for example by exporting it to a file, and for keeping exported files safe.",
+      ],
+    },
+    {
+      heading: "Bendwell Is Not Medical Advice",
+      blocks: [
+        "Bendwell is not a medical device. It does not provide medical advice, and it does not diagnose or treat any condition, including addiction.",
+        "If you plan to stop using alcohol, nicotine, medication, or another substance, talk to a doctor first. Stopping suddenly can be dangerous.",
+        "In an emergency, call your local emergency services. Do not rely on Bendwell for help.",
+      ],
+    },
+    {
+      heading: "Bendwell Reminders and Information",
+      blocks: [
+        "Reminders, streaks, patterns, weekly letters, and amounts from Apple Health or Health Connect are provided as a convenience. They may be late, incomplete, or wrong. Please check important information yourself, and do not rely on Bendwell for anything where a missed reminder or a wrong number could cause harm.",
+      ],
+    },
+    {
       heading: "Apple App Store Additional Terms",
       blocks: [
-        "The following terms apply to any App, including TurboCharged, that you obtain from the Apple App Store. If they conflict with anything else in these Terms, these terms govern for that App.",
+        "The following terms apply to any App, including TurboCharged and Bendwell, that you obtain from the Apple App Store. If they conflict with anything else in these Terms, these terms govern for that App.",
         [
           "Parties: these Terms are an agreement between you and StormXR, LLC only, and not with Apple Inc. ('Apple'). StormXR, LLC, not Apple, is solely responsible for the App and its content.",
           "Scope of license: your license to use the App is limited to a non-transferable license to use the App on Apple-branded products that you own or control, as permitted by the Usage Rules in the Apple Media Services Terms and Conditions, except that the App may be accessed and used by other accounts associated with you through Family Sharing or volume purchasing.",
@@ -327,7 +382,7 @@ export const termsOfUse: LegalDocument = {
     {
       heading: "Google Play",
       blocks: [
-        "If you obtain an App, including TurboCharged, from Google Play, your use of it is also subject to the Google Play Terms of Service. Google is not a party to these Terms and is not responsible for the App, its content, or its maintenance, support, or warranties.",
+        "If you obtain an App, including TurboCharged and Bendwell, from Google Play, your use of it is also subject to the Google Play Terms of Service. Google is not a party to these Terms and is not responsible for the App, its content, or its maintenance, support, or warranties.",
       ],
     },
     {

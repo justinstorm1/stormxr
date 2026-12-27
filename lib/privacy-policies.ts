@@ -934,4 +934,251 @@ export const privacyPolicies: PrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "bendwell",
+    name: "Bendwell",
+    effectiveDate: "December 26, 2026",
+    sections: [
+      {
+        heading: "Introduction",
+        blocks: [
+          "StormXR, LLC ('we', 'our', or 'us') respects your privacy. This Privacy Policy explains how Bendwell handles information when you use our application on iOS (including iPad and Apple Watch) and Android.",
+          "Bendwell is a habit tracker for building good habits and cutting back on or quitting others. It is for people aged 13 and older.",
+          "Bendwell has no accounts, no ads, and no third-party analytics. Your habit data is not stored on any StormXR server.",
+          "Bendwell for Android has not been released yet. What this policy says about Android, Google Play, Health Connect, and Google Drive applies once it launches. What it says about Apple services, such as Apple Health, iCloud, Siri, and Apple Watch, applies only to Bendwell on Apple devices.",
+          "By using Bendwell, you agree to the practices described in this Privacy Policy.",
+        ],
+      },
+      {
+        heading: "Information on Your Device",
+        blocks: [
+          "Bendwell stores the following information on your device:",
+          [
+            "Habits: names, icons, goals, units, schedules, notes, reminders, and routines.",
+            "History: daily amounts, streaks, skipped days, cravings resisted, reasons for missed days (tired, busy, away, sick, or forgot), and graduated habits.",
+            "Daily energy answers: low, okay, or good.",
+            "Weekly letters and app settings.",
+            "Purchase status: whether you have Bendwell Pro.",
+            "Age range: on Apple devices, the answer described in the Age Range section below, where the law requires it.",
+          ],
+          "Habits can reveal sensitive things about you, such as smoking or drinking. We cannot see any of this information unless you send it to us, for example in a support email.",
+        ],
+      },
+      {
+        heading: "Apple Health",
+        blocks: [
+          "On Apple devices, connecting Apple Health is optional. With your permission, Bendwell reads only the following, and only for the features you turn on:",
+          [
+            "Steps",
+            "Exercise",
+            "Workouts",
+            "Mindful minutes",
+            "Sleep",
+            "Water",
+          ],
+          "Bendwell uses this information to fill in the habits you link to Apple Health, to suggest a low-energy day after a short night, and to find patterns. Bendwell never writes to Apple Health.",
+          "Information from Apple Health is never used for advertising, never sold, and never shared with StormXR, LLC or RevenueCat.",
+          "Amounts that came from Apple Health are left out of iCloud sync. They are included in a file you choose to export.",
+          "You can change Bendwell's access at any time in the Health app or in iPhone Settings.",
+        ],
+      },
+      {
+        heading: "Health Connect",
+        blocks: [
+          "This section applies to Bendwell on Android once it launches.",
+          "Connecting Health Connect is optional and part of Bendwell Pro. You link a habit and grant permission, and Bendwell then reads only the following:",
+          [
+            "Steps",
+            "Exercise and workouts",
+            "Mindful minutes",
+            "Sleep",
+            "Hydration",
+          ],
+          "Bendwell uses this information only to fill in the habits you link, to suggest a low-energy day after a short night if you turn that on, and to inform your weekly letter. Bendwell never writes to Health Connect.",
+          "Information from Health Connect is never sold, never used for advertising, and never sent to StormXR, LLC or RevenueCat.",
+          "Amounts that came from Health Connect are not included in Google Drive sync. They are included in a file you choose to export.",
+          "You can change Bendwell's access at any time in Health Connect's settings.",
+        ],
+      },
+      {
+        heading: "iCloud Sync",
+        blocks: [
+          "iCloud sync is an optional Bendwell Pro feature on Apple devices. When it is on, your habits, history, energy answers, and some settings sync through your own iCloud. We have no access to your iCloud data.",
+          "Weekly letters and amounts from Apple Health are not synced.",
+          "Turning sync off stops syncing, but it does not delete files already in iCloud. You can delete those in your device's iCloud storage settings.",
+        ],
+      },
+      {
+        heading: "Google Drive Sync",
+        blocks: [
+          "This section applies to Bendwell on Android once it launches.",
+          "Google Drive sync is optional and part of Bendwell Pro. To use it, you connect a Google account. Google sign-in is used only to connect Drive. It does not create a Bendwell account, and Bendwell does not send your name or email address to us.",
+          "The only Drive access Bendwell has is to a hidden folder for its own data. It cannot see your other Drive files.",
+          "When sync is on, your habits, history, reminders, energy answers, and some settings sync through your own Google Drive. We have no access to this data. Weekly letters and amounts from Health Connect are not synced.",
+          "Turning sync off stops syncing, but it leaves the files in your Drive. You can delete Bendwell's hidden app data in Google Drive's settings, under Manage apps.",
+          "iCloud and Google Drive do not sync with each other. To move between an Apple device and an Android device, export your data to a file and import it on the other device.",
+        ],
+      },
+      {
+        heading: "Weekly Letters",
+        blocks: [
+          "Bendwell can write you a weekly letter about your habits. Letters are always written on your device. Supported Apple devices use Apple's on-device model. Other Apple devices, and Android devices, use built-in sentence templates with no AI.",
+          "Nothing used to write your letters is sent to us or to an outside AI service.",
+        ],
+      },
+      {
+        heading: "Purchases and RevenueCat",
+        blocks: [
+          "Bendwell offers optional Pro features through in-app purchases. Payments are processed by Apple on iOS and, once Bendwell launches there, by Google on Android. We never receive your payment card details.",
+          "We use RevenueCat to manage and verify purchases. RevenueCat receives:",
+          [
+            "A random app user ID.",
+            "Your purchase history.",
+            "Basic device and app information.",
+            "A country estimated from your IP address.",
+          ],
+          "Bendwell does not send RevenueCat your name, email address, habit data, Apple Health or Health Connect data, or age range.",
+          "RevenueCat's privacy policy is at https://www.revenuecat.com/privacy",
+        ],
+      },
+      {
+        heading: "Age Range",
+        blocks: [
+          "This section applies only to Bendwell on Apple devices. Where the law requires it, such as under California's Digital Age Assurance Act, Bendwell asks Apple for your age group: under 13, 13-15, 16-17, or 18 and older. Bendwell never receives your birth date.",
+          "Depending on the law, Apple may share your age group automatically or ask you first.",
+          "The answer stays on your device. It is not synced, exported, sold, or shared, and it is used only to stop children under 13 from using the app.",
+        ],
+      },
+      {
+        heading: "Notifications, Widgets, Apple Watch and Siri",
+        blocks: [
+          "Some Bendwell features show or use your habit information outside the main app:",
+          [
+            "Reminders are local notifications, created on your device.",
+            "Widgets show habit data on your own devices where they are available. On Apple devices, so do Live Activities, Control Center, and the Apple Watch app. This includes the Lock Screen if you turn that on, where other people may be able to see it.",
+            "On Apple devices, Siri and Shortcuts can use your habit names and progress. Apple handles this under its own privacy policy.",
+            "NFC tags can be used to log a habit.",
+          ],
+        ],
+      },
+      {
+        heading: "Export and Import",
+        blocks: [
+          "You can export your Bendwell data to a file, choose where that file goes, and import it again later. An exported file includes amounts that came from Apple Health or Health Connect.",
+          "You are responsible for keeping exported files safe. Anyone who can open the file may be able to read what is in it.",
+        ],
+      },
+      {
+        heading: "What We Don't Collect",
+        blocks: [
+          "Bendwell does not collect:",
+          [
+            "Your precise location.",
+            "Your contacts.",
+            "Your photos.",
+            "Audio from your microphone.",
+            "Advertising identifiers.",
+          ],
+        ],
+      },
+      {
+        heading: "How We Use Information",
+        blocks: [
+          "Bendwell uses the information on your device to run the app's features, such as tracking habits, sending reminders, finding patterns, and writing weekly letters.",
+          "Purchase information is used to provide, verify, and restore Bendwell Pro.",
+          "If you contact us for support, we receive your email address and whatever you choose to include in your message. We use it only to reply to you and to fix problems. Habit and health details can be sensitive, so please share only what we need to help you.",
+        ],
+      },
+      {
+        heading: "Service Providers",
+        blocks: [
+          "Bendwell relies on a small number of other companies:",
+          [
+            "Apple: payments on iOS, age range requests where the law requires them, and the optional Apple Health, iCloud, and Siri features described above, under Apple's own terms and privacy policy.",
+            "Google: once Bendwell launches on Android, payments and the optional Health Connect and Google Drive features described above, under Google's own terms and privacy policy.",
+            "RevenueCat: managing and verifying purchases, as described above.",
+            "Zoho: hosting our support email. Zoho processes the messages you send us.",
+          ],
+        ],
+      },
+      {
+        heading: "Data Sharing",
+        blocks: [
+          "StormXR, LLC does not sell your personal information.",
+          "StormXR, LLC does not share personal information with advertisers or marketing companies, and Bendwell contains no advertising.",
+          "We share information only with the service providers listed above, as described in this policy, or when required by law.",
+        ],
+      },
+      {
+        heading: "Keeping and Deleting Data",
+        blocks: [
+          "Your data stays on your device until you delete it. You can remove it in these ways:",
+          [
+            "Delete All Habits, in Bendwell's Settings, removes your habits, history, energy answers, and weekly letters. If sync is on, it also removes synced data from iCloud or clears your habit data from the files in Google Drive, and removes it from your other synced devices as they sync.",
+            "If sync is off, Delete All Habits does not remove older files already in iCloud or Google Drive. You must delete those in your device's iCloud storage settings, or in Google Drive's settings under Manage apps.",
+            "Deleting the app removes its data from that device. It does not delete iCloud or Google Drive files, files you exported, or device backups.",
+          ],
+          "Bendwell stores amounts from Apple Health, and your weekly letters, separately from your other data and marks them to be left out of iPhone, iPad and Apple Watch backups, including iCloud Backup. Your other Bendwell data, such as habits, amounts you enter yourself and energy check-ins, may be included in your device backups. After you restore a device, Bendwell can read recent amounts from Apple Health again if you allow it. Files you choose to export do include amounts from Apple Health.",
+          "You control device backups in your device settings.",
+          "Bendwell has no accounts, so there is no account to delete.",
+          "RevenueCat keeps purchase records under its own policy. You can email us to ask for deletion.",
+          "We keep support emails for up to 2 years after the last message, unless the law requires us to keep them longer or you ask us to delete them sooner.",
+        ],
+      },
+      {
+        heading: "Your Privacy Rights",
+        blocks: [
+          "Depending on where you live, including in California, you may have the right to ask what personal information we have about you, to get a copy of it, to correct it, or to have it deleted. We will not treat you differently for using these rights.",
+          "Because your habit data stays on your devices and in your own iCloud or Google Drive, we cannot look it up, correct, or delete it for you. You can do that yourself in the app, and you can get a copy by exporting it.",
+          "For support messages or purchase records, email us at the address below. We may need to ask for details that help us find your records.",
+          "We do not sell your personal information or share it for targeted advertising.",
+          "You can withdraw permission at any time:",
+          [
+            "Apple Health: change access in the Health app or iPhone Settings.",
+            "Health Connect (Android): change access in Health Connect's settings.",
+            "iCloud or Google Drive sync: turn it off in Bendwell.",
+            "Notifications: turn them off in your device settings.",
+          ],
+        ],
+      },
+      {
+        heading: "Children's Privacy",
+        blocks: [
+          "Bendwell is not intended for children under 13, and they may not use it.",
+          "On Apple devices, where the law requires it, Apple may tell the app that someone is under 13. That answer stays on the device and is not sent to StormXR, LLC.",
+          "If we learn that a child under 13 has sent us personal information, such as in a support email, we will delete it. Parents and guardians can contact us at the email address below.",
+        ],
+      },
+      {
+        heading: "International Users",
+        blocks: [
+          "Your habit data stays on your devices and, if you turn on sync, in your own iCloud or Google Drive. Where that synced data is stored is up to Apple or Google.",
+          "Support messages and purchase information may be stored and processed in the United States or other countries where we or our service providers operate. These countries may have different data protection laws than yours.",
+        ],
+      },
+      {
+        heading: "Security",
+        blocks: [
+          "Keeping your habit data off our servers is the main way we protect it. You can help by using a passcode on your devices, securing your Apple or Google account, and choosing carefully what appears on your Lock Screen.",
+          "No method of transmission or storage is completely secure, and we cannot guarantee absolute security.",
+        ],
+      },
+      {
+        heading: "Changes to This Privacy Policy",
+        blocks: [
+          "We may update this Privacy Policy from time to time.",
+          "Changes become effective when the updated Privacy Policy is published.",
+          "The Effective Date at the top of this policy indicates the latest revision.",
+        ],
+      },
+      {
+        heading: "Contact Us",
+        blocks: [
+          "Company: StormXR, LLC",
+          "Website: https://www.stormxr.tech",
+          "Email: craigstorm@stormxr.tech",
+        ],
+      },
+    ],
+  },
 ]
